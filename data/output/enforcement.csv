@@ -1,0 +1,14 @@
+enforcement_id,connection_id,action_date,action_type,trigger_reason,arrears_amount,enforcement_status,remarks
+ENF-REST-202603-CONN-1001,CONN-1001,2026-03-16,RESTRICTION_NOTICE,Arrears exceeding threshold: ₹4399.68,4399.68,RESTRICTED,15-day statutory flow restriction notice issued.
+ENF-DISC-202603-CONN-1002,CONN-1002,2026-03-16,DISCONNECTION,Severe arrears balance: ₹9698.09,9698.09,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202603-CONN-1003,CONN-1003,2026-03-16,DISCONNECTION,Severe arrears balance: ₹43720.00,43720.00,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202603-CONN-1004,CONN-1004,2026-03-16,DISCONNECTION,Severe arrears balance: ₹66661.25,66661.25,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202603-CONN-1005,CONN-1005,2026-03-16,DISCONNECTION,Severe arrears balance: ₹441100.00,441100.00,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202603-CONN-1006,CONN-1006,2026-03-16,DISCONNECTION,Severe arrears balance: ₹1297975.00,1297975.00,DISCONNECTED,Physical water supply severed at main tap.
+ENF-REST-202603-CONN-1008,CONN-1008,2026-03-16,RESTRICTION_NOTICE,Arrears exceeding threshold: ₹3233.40,3233.40,RESTRICTED,15-day statutory flow restriction notice issued.
+ENF-DISC-202603-CONN-1009,CONN-1009,2026-03-16,DISCONNECTION,Tampering detected.,37692.50,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202603-CONN-1011,CONN-1011,2026-03-16,DISCONNECTION,Severe arrears balance: ₹11896.65,11896.65,DISCONNECTED,Physical water supply severed at main tap.
+ENF-DISC-202604-CONN-1001,CONN-1001,2026-04-16,DISCONNECTION,Severe arrears balance: ₹9440.70,9440.70,DISCONNECTED,Physical water supply severed at main tap.
+ENF-REST-202604-CONN-1007,CONN-1007,2026-04-16,RESTRICTION_NOTICE,Consecutive unpaid billing cycles: 2,1925.41,RESTRICTED,15-day statutory flow restriction notice issued.
+ENF-DISC-202604-CONN-1008,CONN-1008,2026-04-16,DISCONNECTION,Severe arrears balance: ₹6730.62,6730.62,DISCONNECTED,Physical water supply severed at main tap.
+ENF-REST-202604-CONN-1010,CONN-1010,2026-04-16,RESTRICTION_NOTICE,Arrears exceeding threshold: ₹4377.86,4377.86,RESTRICTED,15-day statutory flow restriction notice issued.

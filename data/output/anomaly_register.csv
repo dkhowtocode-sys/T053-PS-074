@@ -1,0 +1,6 @@
+anomaly_id,connection_id,billing_period,detected_date,anomaly_type,raw_reading,estimated_consumption_kl,resolution_action,status
+ANOM-2026-02-CONN-1007,CONN-1007,2026-02,2026-02-28,DOOR_LOCKED,50.00,15.00,Estimated using historical baseline. Pending actual physical reading.,OPEN
+ANOM-2026-02-CONN-1008,CONN-1008,2026-02,2026-02-28,STUCK,85.00,15.00,Meter mechanism jammed. Test/replacement order dispatched.,PENDING_INSPECTION
+ANOM-2026-02-CONN-1009,CONN-1009,2026-02,2026-02-28,TAMPER_SEAL_BROKEN,312.00,52.50,Tamper seal violated. Punitive consumption assessed; penalty ₹10000.00 levied.,PENALIZED
+ANOM-2026-02-CONN-1010,CONN-1010,2026-02,2026-02-28,BURST,160.00,52.50,Pipe burst verified. 50% excess volume (37.50 kL) granted as concession.,RESOLVED
+ANOM-2026-02-CONN-1011,CONN-1011,2026-02,2026-02-28,BURST,300.00,57.50,Pipe burst verified. 50% excess volume (42.50 kL) granted as concession.,RESOLVED

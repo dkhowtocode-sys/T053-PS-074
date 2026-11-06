@@ -1,0 +1,5 @@
+log_id,timestamp,connection_id,event_type,authorized_by,description,debit_amount,credit_amount,balance_after
+AUD-CMD-01,2026-02-15T00:00:00,CONN-1008,INSPECT_METER,ADMIN_OPERATOR,Administrative meter inspection dispatched. Notes: Dispatched junior engineer for meter inspection,0.00,0.00,0.00
+AUD-CMD-02,2026-02-20T00:00:00,CONN-1008,REPLACE_METER,ADMIN_OPERATOR,"Meter replaced. Old final: 85.00 kL, New initial: 0.00 kL. Installed new ultrasonic pulse meter S/N 99283",0.00,0.00,0.00
+AUD-CMD-03,2026-03-05T00:00:00,CONN-1009,WAIVE_PENALTY,ADMIN_OPERATOR,Penalty/Interest waiver of ₹2000.00 granted. Reason: Executive waiver on disputed tampering assessment,0.00,2000.00,0.00
+AUD-CMD-04,2026-03-10T00:00:00,CONN-1010,ADJUST_BILL,ADMIN_OPERATOR,Discretionary account credit of ₹150.00 applied. Reason: Special concession for muddy municipal line flushing,0.00,150.00,0.00

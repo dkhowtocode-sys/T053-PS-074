@@ -1,0 +1,12 @@
+connection_id,consumer_name,category,pipe_size_mm,sewerage_available,borewell_present,rainwater_harvesting,flat_count,contract_demand_kl,registration_date,status
+CONN-1001,Rajesh Sharma,DOMESTIC,15,True,False,True,1,0.00,2025-01-10,ACTIVE
+CONN-1002,Priya Nair,DOMESTIC,20,True,True,False,1,0.00,2025-01-15,ACTIVE
+CONN-1003,Palm Meadows Apartments,DOMESTIC,40,True,True,True,20,0.00,2024-06-01,ACTIVE
+CONN-1004,Blue Star Diner,NON_DOMESTIC,25,True,False,False,1,0.00,2024-11-20,ACTIVE
+CONN-1005,Apex Steel Works,INDUSTRIAL,50,True,True,True,1,0.00,2023-08-15,ACTIVE
+CONN-1006,Green Valley Township,BULK,50,True,False,True,1,500.00,2023-01-01,ACTIVE
+CONN-1007,Amitabh Roy,DOMESTIC,15,True,False,True,1,0.00,2025-02-01,ACTIVE
+CONN-1008,Kiran Patel,DOMESTIC,15,True,False,False,1,0.00,2025-02-01,ACTIVE
+CONN-1009,Metro Auto Care,NON_DOMESTIC,20,True,False,False,1,0.00,2024-05-10,ACTIVE
+CONN-1010,Suresh Verma,DOMESTIC,15,True,False,True,1,0.00,2025-01-05,ACTIVE
+CONN-1011,Vijay Mallya,DOMESTIC,25,True,False,False,1,0.00,2025-01-01,ACTIVE
