@@ -85,80 +85,21 @@ The **Water and Sewerage Billing Engine** simulates and executes backend billing
 ```
 .
 ├── README.md                   # System documentation and operational manual
-├── main.py                     # Primary CLI execution entrypoint
-├── run_tests.py                # Automated test runner (unit, integration, acceptance)
-├── pyproject.toml              # Build and dependency metadata
-├── docs/                       # Formal engineering specifications
-│   ├── BUSINESS_RULES.md       # Traceable business rules ([BR-01]..[BR-40])
-│   ├── SDD.md                  # System Design Document
-│   ├── DOMAIN_MODEL.md         # Domain entities, value objects, state machines
-│   ├── DECISION_LOG.md         # Architectural Decision Records (ADRs)
-│   └── TEST_STRATEGY.md        # Quality assurance matrix & test methodology
-├── src/
-│   └── water_billing/
-│       ├── __init__.py
-│       ├── cli.py              # CLI argument parser and execution runner
-│       ├── domain/             # Core models, enumerations, and exceptions
-│       │   ├── enums.py
-│       │   ├── models.py
-│       │   └── exceptions.py
-│       ├── application/        # Pipeline orchestration
-│       │   └── pipeline.py
-│       ├── infrastructure/     # Database and CSV I/O adapters
-│       │   ├── database.py
-│       │   └── csv_io.py
-│       ├── connections/        # Connection management service
-│       │   └── service.py
-│       ├── readings/           # Meter reading service
-│       │   └── service.py
-│       ├── consumption/        # Normal & baseline consumption calculator
-│       │   └── calculator.py
-│       ├── anomalies/          # Anomaly detection & resolution
-│       │   ├── detector.py
-│       │   └── resolver.py
-│       ├── tariffs/            # Slabs, minima, cess, and surcharges
-│       │   ├── tariffs.py
-│       │   └── calculator.py
-│       ├── billing/            # Monthly consolidated bill generator
-│       │   └── generator.py
-│       ├── payments/           # FIFO payment allocator
-│       │   └── allocator.py
-│       ├── accounts/           # Multi-month ledger, aging, and interest
-│       │   └── ledger.py
-│       ├── enforcement/        # Supply status and disconnection rules
-│       │   └── manager.py
-│       ├── commands/           # Administrative command processor
-│       │   └── processor.py
-│       └── reporting/          # CSV export coordinator
-│           └── exporter.py
-├── data/
-│   ├── input/                  # Batch input CSVs
-│   │   ├── connections.csv
-│   │   ├── readings.csv
-│   │   ├── payments.csv
-│   │   └── commands.csv
-│   └── output/                 # Generated statutory reports
-│       ├── bills.csv
-│       ├── anomaly_register.csv
-│       ├── collections.csv
-│       ├── arrears.csv
-│       ├── enforcement.csv
-│       └── audit_log.csv
-└── tests/
-    ├── unit/                   # Business rule unit tests
-    │   ├── test_connections.py
-    │   ├── test_consumption.py
-    │   ├── test_anomalies.py
-    │   ├── test_tariffs.py
-    │   ├── test_billing.py
-    │   ├── test_payments.py
-    │   ├── test_enforcement.py
-    │   └── test_commands.py
-    ├── integration/            # Multi-month & pipeline integration tests
-    │   ├── test_billing_pipeline.py
-    │   └── test_multi_month_state.py
-    └── acceptance/             # End-to-end dataset acceptance tests
-        └── test_end_to_end.py
+├── main.py                     # Complete self-contained engine & test suite
+├── .gitignore                  # Git ignore rules
+└── data/
+    ├── input/                  # Batch input CSVs
+    │   ├── connections.csv     # Registered water connections
+    │   ├── readings.csv        # Monthly meter readings
+    │   ├── payments.csv        # Consumer payments
+    │   └── commands.csv        # Administrative actions
+    └── output/                 # Generated statutory reports
+        ├── bills.csv           # Itemised consumer bills
+        ├── anomaly_register.csv# Meter anomaly records
+        ├── collections.csv     # Collection reconciliation
+        ├── arrears.csv         # Arrears & aging register
+        ├── enforcement.csv     # Restriction/disconnection actions
+        └── audit_log.csv       # Immutable administrative audit log
 ```
 
 ---
@@ -221,13 +162,9 @@ Reports written to: data/output
 
 ## 6. Running the Automated Test Suite
 
-The test suite runs with **zero external dependencies** using Python's standard library:
+The test suite is built directly into `main.py` and runs with **zero external dependencies** using Python's standard library:
 ```bash
-python run_tests.py
-```
-Or via `pytest` (if installed):
-```bash
-pytest -v
+python main.py test
 ```
 
 ### Test Suite Execution Output

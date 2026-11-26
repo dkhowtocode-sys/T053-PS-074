@@ -1,2 +1,0 @@
-"""Tests root package."""
-
