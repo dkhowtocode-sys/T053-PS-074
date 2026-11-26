@@ -318,3 +318,4 @@ CREATE TABLE IF NOT EXISTS audit_log (
    `enforcement_id,connection_id,action_date,action_type,trigger_reason,arrears_amount,enforcement_status,remarks`
 6. `audit_log.csv`:
    `log_id,timestamp,connection_id,event_type,authorized_by,description,debit_amount,credit_amount,balance_after`
+

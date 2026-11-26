@@ -44,3 +44,4 @@ class EnforcementError(WaterBillingError):
 class CommandProcessingError(WaterBillingError):
     """Raised when executing an administrative command fails."""
     pass
+

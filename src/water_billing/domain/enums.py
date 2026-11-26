@@ -64,3 +64,4 @@ class ConsumptionType(str, Enum):
     PUNITIVE = "PUNITIVE"
     RECONCILED = "RECONCILED"
     BURST_RELIEF = "BURST_RELIEF"
+

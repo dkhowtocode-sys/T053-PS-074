@@ -99,3 +99,4 @@ class ConnectionService:
             registration_date=datetime.strptime(row["registration_date"], "%Y-%m-%d").date(),
             status=SupplyStatus(row["status"]),
         )
+

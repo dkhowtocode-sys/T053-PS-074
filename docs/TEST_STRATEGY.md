@@ -66,3 +66,4 @@ tests/
   pytest -v
   ```
 - A universal test runner script `run_tests.py` is provided in the repository root to automatically run all unit, integration, and acceptance tests with formatted summary reports and zero external dependencies.
+

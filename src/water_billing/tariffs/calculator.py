@@ -159,3 +159,4 @@ class TariffCalculator:
             adjustments_rebates=total_adjustments_rebates,
             current_charges=current_charges,
         )
+

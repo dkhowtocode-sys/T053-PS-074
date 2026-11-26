@@ -74,3 +74,4 @@ class ConsumptionCalculator:
         recent = normal_consumptions[-periods_window:]
         avg = sum(recent) / Decimal(len(recent))
         return quantize_volume(avg)
+

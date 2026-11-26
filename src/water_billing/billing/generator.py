@@ -102,3 +102,4 @@ class BillGenerator:
         ledger.record_bill(bill)
 
         return bill, resolution.anomaly_record
+

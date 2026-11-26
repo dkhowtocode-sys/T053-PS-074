@@ -37,3 +37,4 @@ class ReportExporter:
         CsvIO.write_arrears(arrears, self.output_dir / "arrears.csv")
         CsvIO.write_enforcement(enforcement, self.output_dir / "enforcement.csv")
         CsvIO.write_audit_log(audit_log, self.output_dir / "audit_log.csv")
+

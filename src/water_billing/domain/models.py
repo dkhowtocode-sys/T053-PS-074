@@ -252,3 +252,4 @@ class CommandRecord:
     parameter_1: str = ""
     parameter_2: str = ""
     remarks: str = ""
+

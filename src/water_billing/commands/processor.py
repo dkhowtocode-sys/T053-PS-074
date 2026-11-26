@@ -113,3 +113,4 @@ class CommandProcessor:
             credit_amount=credit,
             balance_after=balance_after,
         )
+

@@ -438,3 +438,4 @@ class CsvIO:
                     "credit_amount": f"{entry.credit_amount:.2f}",
                     "balance_after": f"{entry.balance_after:.2f}",
                 })
+

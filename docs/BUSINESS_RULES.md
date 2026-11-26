@@ -323,3 +323,4 @@ The command processor must support six atomic administrative commands:
 ### [BR-40] Strict Input Validation & Schema Guard
 - All input files (`connections.csv`, `readings.csv`, `payments.csv`, `commands.csv`) must be parsed with strict schema validation.
 - Missing required fields, unknown category enums, negative meter readings, and invalid date formats must be logged with actionable error descriptions and rejected safely without crashing the billing engine.
+

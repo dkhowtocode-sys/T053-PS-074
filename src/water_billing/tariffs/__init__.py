@@ -17,3 +17,4 @@ __all__ = [
     "BULK_BASE_RATE",
     "BULK_EXCESS_RATE",
 ]
+
